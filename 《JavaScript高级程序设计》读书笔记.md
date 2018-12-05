@@ -11,4 +11,9 @@ function isHostMethod(object, property) {
 }
 ```
 
-- `navigator.userAgent`保存着客户端的相关信息。
+- `navigator.userAgent` 保存着客户端的相关信息。
+
+# 第10章 DOM
+
+DOM（文档对象模型）是针对 HTML 和 XML 文档的一个 API，用层次化的节点树的形式，让开发人员控制、修改页面。
+
