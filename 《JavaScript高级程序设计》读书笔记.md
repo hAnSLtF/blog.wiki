@@ -40,7 +40,7 @@ alert(paragraphs[0].nodeName);
   - `Node.DOCUMENT_FRAGMENT_NODE(11)`
   - `Node.NOTATION_NODE(12)`
 
-  可以通过节点的 `nodetype` 方法来确定节点的类型。
+  可以通过节点的 `nodeType` 方法来确定节点的类型。
 
 - 在众多的节点类型中，`Element 类型`是最常用的类型，它表示了文档中的所有元素，提供了对元素标签名、子节点及特性的访问。特性即是 HTML 元素中的标准特性，如 id、title、classNname等，可以通过`getAttribute()`、`setAttribute()`和 `removeAttribute()`来操作特性。
 
